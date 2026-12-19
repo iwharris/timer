@@ -1,4 +1,4 @@
-import { Timer, HRTime } from '../src/index';
+import { Timer } from '../src/index';
 
 describe('Timer', () => {
     let hrtimeSpy: jest.SpyInstance;

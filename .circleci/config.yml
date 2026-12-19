@@ -28,8 +28,12 @@ jobs:
           command: npm run build
 
       - run:
-          name: Lint code
+          name: Check formatting
           command: npm run prettier
+
+      - run:
+          name: Lint code
+          command: npm run lint
 
       - run:
           name: Run tests
