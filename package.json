@@ -44,15 +44,26 @@
   "devDependencies": {
     "@iwharris/eslint-config": "0.0.1",
     "@iwharris/prettier-config": "0.0.3",
-    "@types/jest": "^24.0.23",
-    "@types/node": "^12.12.14",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.20.8",
     "@typescript-eslint/eslint-plugin": "^2.9.0",
     "eslint": "^6.7.2",
     "eslint-plugin-prettier": "^3.1.1",
-    "jest": "^26.0.1",
+    "jest": "^30.5.2",
     "prettier": "^1.19.1",
-    "ts-jest": "^26.1.0",
-    "typescript": "^3.7.2"
+    "ts-jest": "^29.4.15",
+    "typescript": "^5.9.3"
   },
-  "dependencies": {}
+  "overrides": {
+    "glob": "^14.0.6",
+    "test-exclude": {
+      "minimatch": "^11.0.10"
+    },
+    "file-entry-cache": {
+      "flat-cache": "^4.0.1"
+    },
+    "external-editor": {
+      "tmp": "^0.2.6"
+    }
+  }
 }
