@@ -9,7 +9,7 @@ export type HRTime = [number, number];
  * @example
  */
 export class Timer {
-    private rawTime: HRTime;
+    private rawTime!: HRTime;
 
     constructor() {
         this.start();
